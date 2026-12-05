@@ -26,8 +26,10 @@
 ## 安装
 
 1. 安装 [Tampermonkey](https://www.tampermonkey.net/)（或 Violentmonkey）
-2. 打开 `weread-douban.user.js` 安装
-   - 也可以先下载本仓库的 `weread-douban.user.js`，拖进 Tampermonkey 管理面板安装
+2. 点击安装脚本（Tampermonkey 会弹出安装页）：
+   - GitHub 直装：<https://raw.githubusercontent.com/Andy0526/weread-douban/main/weread-douban.user.js>
+   - 或到 [Releases](https://github.com/Andy0526/weread-douban/releases) 下载 `weread-douban.user.js`，拖进 Tampermonkey 管理面板安装
+   - Greasy Fork 版本：发布后补充链接
 3. 打开微信读书网页版，点右下角「显示豆瓣评分」
 
 ## 使用
